@@ -41,12 +41,12 @@ Content-Type: application/json
     "score": "9",
     "resultDate": "2020-09-28",
     "ext": {
-		"resultValueType": "1-10",
-	},
+  "resultValueType": "1-10",
+ },
     "studyLoad": {
-		  "studyLoadUnit": "ects",
-		   "value": 15
-	     }
+    "studyLoadUnit": "ects",
+     "value": 15
+      }
   }
 }
 ```
